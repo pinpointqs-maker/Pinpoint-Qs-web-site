@@ -1,0 +1,8 @@
+{
+  "name": "Pinpoint Quantity Surveyors",
+  "description": "Quantity Surveying & Project Management Consultants website based in Kaduwela, Sri Lanka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
